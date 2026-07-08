@@ -35,6 +35,11 @@ def calculate():
         for symbol in operations:
             print(symbol)
         ops= input("Which operation do you want to perform? ")
+        if ops not in operations:
+            print("\n operation not available. ")
+            print("\n"*10)
+            should_accumulate= False
+            calculate()
         num2= float(input("What is the second number: "))
         answer= operations[ops](num1,num2)
         print(f"{num1} {ops} {num2} = {answer} ")

@@ -7,7 +7,12 @@ def multiply(n1,n2):
 def divide(n1,n2):
     return n1/n2
 operations= {'+': add,'-': substract,'*':multiply,'/':divide,}
-num1= float(input("What is the first number: "))
-for symbol in operations:
-    print(symbol)
-num2= float(input("What is the second number: "))
+def calculate():
+    num1= float(input("What is the first number: "))
+    for symbol in operations:
+        print(symbol)
+    ops= input("Which operation do you want to perform? ")
+    num2= float(input("What is the second number: "))
+    answer= operations[ops](num1,num2)
+    print(f"{num1} {ops} {num2} = {answer} ")
+    
